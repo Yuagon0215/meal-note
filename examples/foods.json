@@ -1,0 +1,30 @@
+[
+  {
+    "sourceCode": "demo-01",
+    "sourceVersion": "synthetic",
+    "displayName": "デモごはん",
+    "officialName": "デモごはん 調理後",
+    "foodState": "調理後",
+    "aliases": ["デモ", "demo rice"],
+    "isFeatured": false,
+    "searchPriority": 0,
+    "calories": 120,
+    "proteinG": 3,
+    "fatG": 0,
+    "carbsG": 27
+  },
+  {
+    "sourceCode": "demo-02",
+    "sourceVersion": "synthetic",
+    "displayName": "デモごはん 具入り",
+    "officialName": "デモごはん 具入り 調理後",
+    "foodState": "調理後",
+    "aliases": [],
+    "isFeatured": true,
+    "searchPriority": 10,
+    "calories": 160,
+    "proteinG": 6,
+    "fatG": 4,
+    "carbsG": 25
+  }
+]

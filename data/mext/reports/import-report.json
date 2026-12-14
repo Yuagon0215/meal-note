@@ -1,0 +1,94 @@
+{
+  "sourceVersion": "八訂増補2023年（2026-03-27正誤反映）",
+  "sourceRows": 2538,
+  "normalizedRows": 2538,
+  "skippedRows": 0,
+  "duplicateSourceCodes": [],
+  "validationErrors": [],
+  "rowsWithSpecialValues": 464,
+  "rowsWithNullNutrition": 168,
+  "nullCounts": {
+    "calories": 0,
+    "proteinG": 23,
+    "fatG": 78,
+    "carbsG": 80
+  },
+  "markerCounts": {
+    "numeric": 9125,
+    "estimated": 846,
+    "trace": 173,
+    "estimated_trace": 6,
+    "unmeasured": 2,
+    "missing": 0
+  },
+  "correctionApplications": 9,
+  "featuredMapped": [
+    {
+      "sourceCode": "01004",
+      "displayName": "オートミール",
+      "officialName": "えんばく　オートミール"
+    },
+    {
+      "sourceCode": "01026",
+      "displayName": "食パン",
+      "officialName": "こむぎ　［パン類］　角形食パン　食パン"
+    },
+    {
+      "sourceCode": "01088",
+      "displayName": "白米",
+      "officialName": "こめ　［水稲めし］　精白米　うるち米"
+    },
+    {
+      "sourceCode": "02007",
+      "displayName": "さつまいも",
+      "officialName": "＜いも類＞　（さつまいも類）　さつまいも　塊根　皮なし　蒸し"
+    },
+    {
+      "sourceCode": "02019",
+      "displayName": "じゃがいも",
+      "officialName": "＜いも類＞　じゃがいも　塊茎　皮なし　水煮"
+    },
+    {
+      "sourceCode": "04032",
+      "displayName": "豆腐",
+      "officialName": "だいず　［豆腐・油揚げ類］　木綿豆腐"
+    },
+    {
+      "sourceCode": "04046",
+      "displayName": "納豆",
+      "officialName": "だいず　［納豆類］　糸引き納豆"
+    },
+    {
+      "sourceCode": "07107",
+      "displayName": "バナナ",
+      "officialName": "バナナ　生"
+    },
+    {
+      "sourceCode": "10134",
+      "displayName": "鮭",
+      "officialName": "＜魚類＞　（さけ・ます類）　しろさけ　生"
+    },
+    {
+      "sourceCode": "11220",
+      "displayName": "鶏むね肉",
+      "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　むね　皮なし　生"
+    },
+    {
+      "sourceCode": "11227",
+      "displayName": "鶏ささみ",
+      "officialName": "＜鳥肉類＞　にわとり　［若どり・副品目］　ささみ　生"
+    },
+    {
+      "sourceCode": "12004",
+      "displayName": "卵",
+      "officialName": "鶏卵　全卵　生"
+    },
+    {
+      "sourceCode": "13003",
+      "displayName": "牛乳",
+      "officialName": "＜牛乳及び乳製品＞　（液状乳類）　普通牛乳"
+    }
+  ],
+  "missingFeaturedCodes": [],
+  "aliasCount": 29
+}

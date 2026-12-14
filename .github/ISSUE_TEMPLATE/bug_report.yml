@@ -1,0 +1,41 @@
+name: Bug report
+description: Describe a reproducible problem with synthetic data.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For suspected access to another person's data or credential exposure, use the private process in SECURITY.md.
+        Reports in English or Japanese are welcome. 日本語でも報告できます。
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Version or commit, OS, browser or Node version, installed PWA or browser tab.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use fictional foods and accounts. For calculations include the basis, amount and unit.
+      placeholder: |
+        1. Create a test food with 160 kcal per 100 g.
+        2. Log 150 g for lunch.
+        3. Open the daily summary.
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: Expected and observed results
+      description: Include whether the result changes after a reload, a retry or signing in again.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I have excluded personal records, photos, credentials, private URLs and raw browser traces.
+          required: true

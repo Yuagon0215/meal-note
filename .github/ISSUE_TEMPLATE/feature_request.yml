@@ -1,0 +1,28 @@
+name: Feature request
+description: Propose a workflow, documentation improvement or catalog change.
+title: "[Proposal] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English and Japanese are welcome. 日本語でも提案できます。
+        Use invented examples and keep personal records, photos and private links out of this issue.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Explain the current workflow, where you get stuck and any workaround.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What would success look like?
+      description: Give one input, the expected result and which existing behavior should stay the same.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Catalog sources and compatibility
+      description: For data changes, include the edition, food code, field and public source. Explain any impact on saved meals.

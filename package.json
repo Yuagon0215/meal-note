@@ -1,0 +1,49 @@
+{
+  "name": "meal-note",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "WATCHPACK_POLLING=true WATCHPACK_POLLING_INTERVAL=1000 next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:e2e": "node scripts/local.mjs e2e",
+    "db:setup-runtime-role": "node --env-file=.env.local scripts/setup-runtime-role.ts",
+    "mext:prepare": "node scripts/import-mext.ts prepare",
+    "mext:import": "node --env-file=.env.local scripts/import-mext.ts import",
+    "storage:setup": "node --env-file=.env.local scripts/setup-storage.ts",
+    "demo": "node scripts/local.mjs demo",
+    "food": "node scripts/food.ts",
+    "mext:fetch": "node scripts/fetch-mext.mjs"
+  },
+  "dependencies": {
+    "@node-rs/argon2": "2.2.0",
+    "@supabase/supabase-js": "2.57.4",
+    "next": "16.4.6",
+    "postgres": "3.4.9",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "server-only": "0.0.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.8",
+    "@playwright/test": "^1.55.1",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "16.4.6",
+    "read-excel-file": "9.3.10",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "5.1.2"
+  }
+}

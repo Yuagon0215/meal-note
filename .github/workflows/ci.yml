@@ -1,0 +1,41 @@
+name: Verify Meal Note
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Check offline examples before installing dependencies
+        run: |
+          test "$(node examples/food.ts)" = "白米 150 g 234 kcal"
+          test "$(python3 examples/food.py)" = "白米 150 g 234 kcal"
+      - run: npm ci
+      - run: npm audit --audit-level=high
+      - run: npm run mext:fetch
+      - run: npm run mext:prepare
+      - run: git diff --exit-code -- data/mext/generated data/mext/reports
+      - run: npm test
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run build
+      - name: Prepare local PostgreSQL and Chromium
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y postgresql-16 postgresql-contrib
+          echo "/usr/lib/postgresql/16/bin" >> "$GITHUB_PATH"
+          npx playwright install --with-deps chromium
+      - run: npm run test:e2e
