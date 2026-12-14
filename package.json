@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@node-rs/argon2": "2.2.0",
-    "@supabase/supabase-js": "2.57.4",
+    "@supabase/supabase-js": "2.120.0",
     "next": "16.4.6",
     "postgres": "3.4.9",
     "react": "19.2.4",
