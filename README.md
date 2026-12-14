@@ -34,6 +34,9 @@ The catalog contains 2,538 records. The CLI can calculate portions for 2,370 wit
 
 ## Run a disposable demo
 
+> [!IMPORTANT]
+> Use fictional data for evaluation. Photo isolation was tested with a simulated Storage API. We have not verified live Supabase bucket policies or object recovery, or PWA installation and standalone behavior on physical iOS and Android devices. Before storing real records, gate registration, test access with two accounts and an anonymous client, and rehearse recovery on your own isolated deployment. See the [self-hosting checklist](docs/SELF_HOSTING.md).
+
 On macOS or Linux, install PostgreSQL server tools (16 or 17 with `pgcrypto` and `pg_trgm`). Run as an ordinary OS user. Put the server's bin directory on your PATH. On Ubuntu with PostgreSQL 16 it is `/usr/lib/postgresql/16/bin`. On Homebrew use the bin directory of `postgresql@17`.
 
 ```sh

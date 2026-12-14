@@ -32,6 +32,9 @@ node scripts/food.ts ごはん 150
 
 ## 一時DBで試す
 
+> [!IMPORTANT]
+> お試しには架空のデータを使ってください。写真の利用者間分離は模擬Storage APIで検証しました。実際のSupabaseのバケット権限と写真復元、iOS・Android実機でのPWAのインストールと単独起動は未検証です。実データを保存する前に、登録制限、匿名・2アカウントでのアクセス制御、復元を隔離した環境で確認してください。[配備前の確認手順](docs/SELF_HOSTING.md)
+
 macOSまたはLinuxでPostgreSQL 16か17のサーバー一式と pgcrypto・pg_trgm を用意します。一般ユーザーでサーバーのbinディレクトリにPATHを通してください。Ubuntuの16系では `/usr/lib/postgresql/16/bin` です。
 
 ```sh

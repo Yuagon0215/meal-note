@@ -15,7 +15,7 @@ Start with a new, isolated Supabase project and a single deployment of the Next.
 
 The custom session identifies the account. The server selects the matching owner and lowers its login to `meal_app` inside transactions. RLS policies allow this shared application role to access multiple accounts. Browser roles must have no application table privileges. Keep DB and Storage keys on the server. The Storage key is privileged. A private bucket alone cannot establish user ownership.
 
-Verify signup, logout, login, a saved meal, a second account and photo access before accepting real data. Rehearse [recovery](DATA_PRESERVATION.md) with fictional data. Test the installed PWA on your target devices. The automated desktop flow covers a subset of this checklist.
+Verify signup, logout, login, a saved meal, a second account and photo access before accepting real data. Rehearse [recovery](DATA_PRESERVATION.md) with fictional data. Test the installed PWA on your target devices. The browser tests emulate narrow touch screens and check the launch path and manifest icons. The Storage HTTP service is simulated. Live bucket permissions and recovery, installation on physical devices and standalone PWA behavior remain unverified.
 
 ## Troubleshooting
 
